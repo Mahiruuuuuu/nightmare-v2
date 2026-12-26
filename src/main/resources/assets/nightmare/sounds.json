@@ -1,0 +1,42 @@
+{
+  "theme": {
+    "sounds": [
+      "nightmare:theme"
+    ]
+  },
+  "appear": {
+    "sounds": [
+      "nightmare:appear"
+    ]
+  },
+  "whisper": {
+    "sounds": [
+      "nightmare:whisper"
+    ]
+  },
+  "steps": {
+    "sounds": [
+      "nightmare:steps"
+    ]
+  },
+  "strike": {
+    "sounds": [
+      "nightmare:strike"
+    ]
+  },
+  "scare": {
+    "sounds": [
+      "nightmare:scare"
+    ]
+  },
+  "vanish": {
+    "sounds": [
+      "nightmare:vanish"
+    ]
+  },
+  "heartbeat": {
+    "sounds": [
+      "nightmare:heartbeat"
+    ]
+  }
+}
